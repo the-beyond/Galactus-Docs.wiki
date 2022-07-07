@@ -8,8 +8,18 @@ To plan our objects, we need to look at the data we will store.
   * Api Key
   * Discord ID/name
   * TimeZone Offset
-  * Pronouns (or can we pull this from discord pronoun bot?)
-  * Month and Day of birthday?  
+  * Month and Day of birthday? 
+  * Not storing:
+    * Pronouns (the discord pronoun bot will set a role, and using the discord library we can parse the pronoun if we need it so we ?) 
+* Stats
+  * Member Id
+  * Date
+  * Time since Last Update
+  * Combat Stats
+    * Str, Speed, Def, Dex, 
+  * NNB
+  * Work Stats
+    * Manual, Int, End
 * Betting
 * Lottos
   * Lotto 
