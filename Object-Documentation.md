@@ -14,7 +14,7 @@ To plan our objects, we need to look at the data we will store.
 * Stats
   * Member Id
   * Date
-  * Time since Last Update
+  * Time since Prior Update
   * Combat Stats
     * Str, Speed, Def, Dex, 
   * NNB
