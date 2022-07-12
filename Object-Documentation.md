@@ -1,16 +1,45 @@
-To plan our objects, we need to look at the data we will store.
+To plan our objects, we need to look at the data we will store.  
+
+A few conventions:  all times will be stored in UTC (torn time)
 
 * Faction Data
-  * ID
+  * torn ID
   * Name
 * Member Data
-  * ID
+  * torn ID
   * Api Key
   * Discord ID/name
   * TimeZone Offset
   * Month and Day of birthday? 
   * Not storing:
     * Pronouns (the discord pronoun bot will set a role, and using the discord library we can parse the pronoun if we need it so we ?) 
+* Member Availability
+  * 0-24 boolean fields:  true = available, false = not available for chain. 
+* Chain
+  * number of participants
+  * date
+  * start time
+  * end time
+  * duration
+  * total hits
+  * respect earned
+* Chain Participation Info
+  * Chain
+  * Member
+  * hits attempted
+  * leaves
+  * hospitalizes
+  * mugs
+  * fails
+  * total respect
+  * average respect (successful hits only counted)
+* Chain Summary
+  * Member
+  * total hits ever attempted in chains
+  * total leaves all time
+  * total hospitalization all time
+  * total mugs all time
+  * total respect from chains
 * Stats
   * Member Id
   * Date
