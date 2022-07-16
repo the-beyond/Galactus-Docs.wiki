@@ -63,5 +63,8 @@ A few conventions:  all times will be stored in UTC (torn time)
     * Player
     * number of entries
     * join or hax etc?
+* Tickets 
+  * Member
+  * Ticket count  #how to log/track where a member's tickets come from in case of errors?
 
 
